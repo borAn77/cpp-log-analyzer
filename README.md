@@ -36,6 +36,9 @@ Info: 3
 Warnings: 1
 Errors: 2
 ```
+## Screenshot
+
+https://github.com/borAn77/cpp-log-analyzer/issues/1#issue-4048280302
 
 ---
 
